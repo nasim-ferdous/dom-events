@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dom summery</title>
+  </head>
+  <body>
+    <h1>Dom event summery</h1>
+    <input id="input-name" type="text" placeholder="your name" />
+    <button onclick="addName()">Update name</button>
+    <button id="add-name">Update Name</button>
+    <div id="name-container"></div>
+
+    <script>
+      function addName() {
+        const inputName = document.getElementById("input-name");
+        const newName = inputName.value;
+
+        // parent
+        const nameContainer = document.getElementById("name-container");
+        // create child
+        const p = document.createElement("p");
+        p.innerText = newName;
+
+        // append
+        nameContainer.appendChild(p);
+
+        inputName.value = "";
+      }
+      //   add event listener
+      document
+        .getElementById('add-name"')
+        .addEventListener("click", function () {});
+    </script>
+  </body>
+</html>
